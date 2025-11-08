@@ -11,6 +11,7 @@
 
 ###Apariencia de los vídeos
 Los vídeos apareceran ordenados, pero serán visibles todos en la pantalla, formando una cuadrícula. 
+MOstrar información del profesor. 
 
 
 
