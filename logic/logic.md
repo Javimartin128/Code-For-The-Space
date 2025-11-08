@@ -7,5 +7,5 @@
 - Duración.
 - Nivel.
 
-
-
+##**Corrección del fallo en el login**
+El login identificará al alumno de modo que al entrar en la página y registrarse, sólo verá los vídeos de aquellos cursos en los que está apuntado. 
